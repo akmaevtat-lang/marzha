@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="480" viewBox="0 0 640 480">
+ <defs>
+  <linearGradient id="wash" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f6f7f5"/><stop offset="1" stop-color="#c1d9e3"/></linearGradient>
+  <linearGradient id="ink" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#c1d9e3"/><stop offset=".62" stop-color="#425e68"/></linearGradient>
+  <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f4f7f6"/><stop offset="1" stop-color="#8fa3a9"/></linearGradient>
+ </defs>
+ <rect width="640" height="480" fill="url(#wash)"/>
+ <path d="M0 355h640v125H0z" fill="#fff" opacity=".22"/>
+ <ellipse cx="320" cy="361" rx="220" ry="33" fill="#425e68" opacity=".13"/>
+ 
+<path d="M204 118l185-23 49 31v217l-184 23-50-27z" fill="#7d9ba4" stroke="#37535e" stroke-width="5"/>
+<path d="M204 118l186-22v230l-186 22z" fill="url(#metal)" stroke="#37535e" stroke-width="4"/>
+<path d="M224 136l145-16v181l-145 16z" fill="#cedce0" stroke="#728e98" stroke-width="4"/>
+<path d="M248 161l96-10v48l-96 10z" fill="#294857"/>
+<path d="M259 173l66-7v18l-66 7z" fill="#98d4b8"/>
+<circle cx="271" cy="244" r="9" fill="#4a9f76"/><circle cx="300" cy="241" r="9" fill="#e2a853"/><circle cx="331" cy="237" r="9" fill="#b85d52"/>
+<path d="M350 226v34" stroke="#586b75" stroke-width="6" stroke-linecap="round"/>
+</svg>

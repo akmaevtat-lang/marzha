@@ -1,0 +1,7 @@
+1:"$Sreact.fragment"
+2:I[95126,["772","static/chunks/772-d63f8fab8d227467.js","177","static/chunks/app/layout-f917df0382666120.js"],"TooltipProvider"]
+3:I[8351,[],""]
+4:I[36995,[],""]
+5:I[79362,["772","static/chunks/772-d63f8fab8d227467.js","177","static/chunks/app/layout-f917df0382666120.js"],"Toaster"]
+:HL["/marzha/_next/static/css/8084f5326dc1ca1a.css","style"]
+0:{"rsc":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/marzha/_next/static/css/8084f5326dc1ca1a.css","precedence":"next"}]],["$","html",null,{"lang":"ru","className":"h-full antialiased","children":["$","body",null,{"className":"min-h-full flex flex-col","children":[["$","$L2",null,{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}],["$","$L5",null,{}]]}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"gqabFPCpDKZvREhub0fIP"}

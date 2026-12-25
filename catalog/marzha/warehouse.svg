@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="480" viewBox="0 0 640 480">
+ <defs>
+  <linearGradient id="wash" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f6f7f5"/><stop offset="1" stop-color="#ded1b5"/></linearGradient>
+  <linearGradient id="ink" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ded1b5"/><stop offset=".62" stop-color="#6a5a46"/></linearGradient>
+  <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f4f7f6"/><stop offset="1" stop-color="#8fa3a9"/></linearGradient>
+ </defs>
+ <rect width="640" height="480" fill="url(#wash)"/>
+ <path d="M0 355h640v125H0z" fill="#fff" opacity=".22"/>
+ <ellipse cx="320" cy="361" rx="220" ry="33" fill="#6a5a46" opacity=".13"/>
+ 
+<path d="M127 125h386v211H127z" fill="#b9c9c7"/>
+<path d="M112 124l208-62 208 62z" fill="#69847c"/>
+<path d="M155 145h330v184H155z" fill="#e7e8d9"/>
+<path d="M176 170v164m287-164v164M176 180h287m-287 66h287m-287 75h287" stroke="#65736b" stroke-width="10"/>
+<g fill="url(#ink)" stroke="#83654c" stroke-width="3"><path d="M194 198h64v43h-64zM268 197h76v44h-76zM353 190h89v51h-89zM196 265h92v51h-92zM297 274h53v42h-53zM361 261h80v55h-80z"/></g>
+<path d="M224 198v16m81-17v17m93-23v20m-158 53v19m162-24v19" stroke="#d4b793" stroke-width="4"/>
+</svg>
